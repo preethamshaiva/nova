@@ -2,7 +2,7 @@
 
 Nova is a Phase 1 Android prototype for a privacy-respecting personal AI voice assistant.
 
-<b>check out live here :</b> https://preetham078.github.io/nova/
+<b>check out live here :</b> https://preethamshaiva.github.io/nova/
 
 
 ## Phase 1 Features
